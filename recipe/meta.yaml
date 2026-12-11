@@ -3,7 +3,7 @@
 
 package:
   name: r-stringdist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5c4db4437dc9ca8d543fe319da1aacbec70425704d3d9a057585a9ea26f61b6d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
